@@ -105,6 +105,13 @@ claude plugin install zh-cn@zh-cn
 
 修改 `output-styles/zh-cn.md` 后重新执行 `/reload-plugins` 或重启会话即可看到效果。
 
+## 常见问题
+
+- **安装时提示 `git not found`**：从 GitHub 安装或更新市场插件需要 Git。请安装 [Git for Windows](https://git-scm.com/downloads/win)，并确认 `git` 在 PATH 中（例如 `E:\git\Git\cmd`），然后重启终端或 Claude Code 再试。
+- **安装后回复还是英文**：先确认插件已启用（`claude plugin list` 中 `zh-cn@zh-cn` 为 enabled），然后新开一个会话；如果当前会话支持，也可以执行 `/reload-plugins`。插件通过强制输出风格生效，不需要再手动设置。
+- **找不到 `/zh-cn:zh`**：确认插件处于启用状态；可以在 `/plugin` 的已安装列表里查看。也可以直接问 Claude“中文插件怎么用”。
+- **菜单、按钮还是英文**：这是 Claude Code 程序内置的固定 UI，插件无法替换。插件负责 Claude 生成的全部内容。若想让会话标题也中文，使用上面「可选项」里的 `language` 设置。
+
 ## 许可
 
 [MIT](./LICENSE) © 2026 haitun456
