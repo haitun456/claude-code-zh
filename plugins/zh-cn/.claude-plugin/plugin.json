@@ -1,0 +1,23 @@
+{
+  "name": "zh-cn",
+  "displayName": "中文界面（简体）",
+  "icon": "./.claude-plugin/icon.png",
+  "version": "1.0.0",
+  "description": "让 Claude Code 始终用简体中文回复。安装并启用后自动生效，不需要手动切换输出风格。",
+  "author": {
+    "name": "haitun456",
+    "url": "https://github.com/haitun456"
+  },
+  "homepage": "https://github.com/haitun456/claude-code-zh",
+  "repository": "https://github.com/haitun456/claude-code-zh",
+  "license": "MIT",
+  "keywords": [
+    "中文",
+    "简体中文",
+    "chinese",
+    "zh-cn",
+    "i18n",
+    "language",
+    "localization"
+  ]
+}
